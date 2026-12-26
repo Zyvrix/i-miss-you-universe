@@ -3,23 +3,28 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>I miss you · a universe of words · @arpita_techai</title>
+<title>I Miss You Universe</title>
+<meta name="description" content="A tiny 3D universe made of words orbiting a glowing sun.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://zyvrix.github.io/i-miss-you-universe/">
+<meta property="og:title" content="I Miss You Universe">
+<meta property="og:description" content="A tiny 3D universe made of words orbiting a glowing sun.">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="I Miss You Universe">
+<meta name="twitter:description" content="A tiny 3D universe made of words orbiting a glowing sun.">
 <style>
   html, body { margin: 0; height: 100%; overflow: hidden; background: #020208; font-family: system-ui, sans-serif; }
   #ui { position: fixed; left: 12px; top: 12px; display: flex; gap: 8px; z-index: 2; }
   button { background: #1d1220; color: #ffd6ea; border: 1px solid #6b3657; border-radius: 8px; padding: 7px 12px; font-size: 13px; cursor: pointer; }
-  #credit { position: fixed; right: 12px; bottom: 10px; color: #f6e6ee; font-size: 12px; opacity: .55; }
 </style>
 <script type="importmap">{ "imports": { "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js", "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/" } }</script>
 </head>
 <body>
 <div id="ui"><button id="go">✨ Assemble the universe</button></div>
-<div id="credit">made by @Amit
-</div>
 <script type="module">
 // A tiny universe where every dot of the orbits is the sentence "I miss you".
 // Press the button: the words fly in from far away and settle into rings around the sun.
-// Drag to look around, scroll to zoom.  by @arpita_techai — a simple starter version.
+// Drag to look around and scroll to zoom.
 import * as THREE from 'three';
 import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
 
