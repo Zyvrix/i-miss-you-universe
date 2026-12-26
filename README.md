@@ -14,6 +14,6 @@ Open <http://localhost:5173>, drag to look around, scroll to zoom, and press **A
 
 ## Live site
 
-<https://zyvrix.github.io/i-miss-you-universe/>
+<https://zyvrix.github.io/i-miss-you-universe/?v=2>
 
 Changes pushed to `main` are deployed automatically with GitHub Pages.
